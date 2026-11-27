@@ -1,0 +1,47 @@
+name: Reel de Noticias
+
+# Lo dispara el bot de Noticias (repositorio privado) cada vez que le toca un reel. Aquí solo llega
+# lo que se va a publicar (guion, pie y fotos); la línea editorial se queda en el repositorio privado.
+# Como este repositorio es público, armar los reels aquí no gasta minutos de GitHub.
+on:
+  repository_dispatch:
+    types: [reel_noticias]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: reel-noticias
+  cancel-in-progress: false
+
+jobs:
+  reel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Instalar
+        run: |
+          if ! ffmpeg -version >/dev/null 2>&1 || ! ffprobe -version >/dev/null 2>&1; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          fi
+          pip install requests feedparser Pillow edge-tts
+
+      - name: Armar y publicar el reel
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_PAGE_ID: ${{ vars.META_PAGE_ID }}
+          META_IG_ID: ${{ vars.META_IG_ID }}
+        run: python taller.py
