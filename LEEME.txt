@@ -1,0 +1,59 @@
+EDITOR DE REELS DE COORDENADA 18
+================================
+
+Le mandas un video (o su enlace) al bot de Telegram y te lo devuelve editado en tu plantilla
+(4:5, banda azul, pestaña, sirena, título con amarillo, logo y el recorte del personaje), con el
+pie, los hashtags y un pronóstico de si pinta para pegar. Tocas "Publicar" y sale en Instagram,
+Facebook y TikTok.
+
+CÓMO SE USA (en Telegram)
+- Manda el video como VIDEO (no como archivo), o pega el enlace de TikTok, Instagram, Facebook
+  o X (desde la app: Compartir → Telegram → el bot). Con el enlace no hay límite de tamaño.
+- No hace falta escribir nada más. Si quieres, puedes poner el contexto o una orden:
+  "con Bukele", "sin recorte", "internacionales", "sin sirena", "completo".
+- Para cambiar algo, responde al reel con:
+    el título nuevo (lo que pongas entre *asteriscos* sale en amarillo)
+    "completo"     el video entero, sin cortar
+    "desde 0:12"   que empiece en ese segundo
+    "hasta 0:40"   que termine en ese segundo
+    "sin recorte", "con Abinader", "recorte a la izquierda", "internacionales", "sin sirena"
+- Para guardar un personaje: mándale su PNG sin fondo COMO ARCHIVO con el pie
+  "recorte Nombre Apellido". Desde ahí lo pone solo cuando la noticia sea de esa persona.
+- /recortes muestra los personajes guardados.
+
+LA COLA (para que publique aunque no te conectes)
+- Debajo de cada reel hay un botón "🗓️ A la cola". El reel sale solo en el próximo turno libre:
+  7:30 am, 12:30 pm y 7:30 pm (uno por turno). Si escribes "a la cola" junto al video, se va directo.
+- Sirven videos que no son de hoy (como el de la torre o el del señor indignado): el texto no dice
+  "hoy" ni "último minuto" si no se confirma que pasó hoy.
+- /cola muestra lo que falta por salir y a qué hora. Te avisa cuando quedan 2 o menos.
+- Si algo falla al publicar, el reel se queda en la cola para el próximo turno.
+- Para cambiar los turnos: variable COLA_HORAS en GitHub (por ejemplo 07:30,10:00,12:30,16:00,19:30).
+- Revisa cada 5 minutos (GitHub a veces se atrasa un poco más).
+
+LO QUE HACE SOLO (las reglas que salieron del análisis de tus reels)
+- Ve y escucha el video con Gemini y busca la noticia en Google Noticias para confirmarla.
+  Si no la encuentra, el texto la presenta como "un video que circula en redes".
+- Escoge el pedazo más fuerte: que el primer segundo tenga una cara hablando, un choque o algo raro.
+  Si es una escena (incendio, edificio, selfie): de 10 a 20 segundos. Si alguien está argumentando:
+  hasta 50 segundos, terminando después de la frase más fuerte. Nunca más de un minuto.
+- Escribe el título como habla la gente (nada de "establecimiento comercial" ni "implementa"),
+  empezando por el nombre o lo más fuerte, y revisa la ortografía y la categoría.
+- Te dice si pinta para pegar, normal o flojo, y por qué (por ejemplo: acto de partido, anuncio de
+  una institución, desgracia sin cara, o un video que la persona famosa subió en su propia cuenta).
+- No deja publicar si se ve la cara de un menor o se identifica a una víctima de violencia sexual.
+- Avisa si el video trae marca de agua (TikTok, logos de canales) o si tiene sangre.
+
+TALLER DE REELS DEL BOT DE NOTICIAS
+- Este repositorio también arma los reels automáticos del bot de Noticias (archivo taller.py y
+  .github/workflows/reel.yml). El bot de Noticias, que es privado, escribe el guion con tu línea
+  editorial y manda aquí solo lo que se va a publicar (guion, pie y fotos). Aquí se arma el video
+  y se publica en Facebook e Instagram, sin gastar minutos de GitHub. El aviso con los enlaces llega
+  a este bot. Para conectarlo, el bot de Noticias necesita el secreto TALLER_TOKEN.
+
+SECRETOS QUE HACEN FALTA (Settings → Secrets and variables → Actions)
+  TELEGRAM_TOKEN    el token del bot NUEVO que creas en BotFather
+  TELEGRAM_CHAT_ID  tu número de chat (el bot te lo dice la primera vez que le escribes)
+  GEMINI_API_KEY    mejor una clave nueva, de un proyecto aparte, para no gastar el cupo de las noticias
+  META_PAGE_TOKEN   el mismo token de la página que usa el bot de noticias
+  ZERNIO_API_KEY    el mismo de Zernio (opcional: sin él no sube a TikTok)

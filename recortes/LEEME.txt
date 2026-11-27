@@ -1,0 +1,2 @@
+Aquí van los recortes de personajes (PNG sin fondo).
+Se agregan solos cuando le mandas el PNG al bot como archivo con el pie «recorte Nombre Apellido».
