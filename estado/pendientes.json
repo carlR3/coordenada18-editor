@@ -1,1 +1,20 @@
-{}
+{
+ "6": {
+  "estado": "listo",
+  "fecha": "2026-11-27T03:48:09-04:00",
+  "video": "BAACAgEAAxkDAAMGawk1uEnt1qOZsyLDuTUZiQ4EZf0AArwIAAIdoFBEw_GMdw0QZqU9BA",
+  "url": "https://vt.tiktok.com/ZSsBRctu3/",
+  "pie": "Un video grabado desde una zona montañosa en Haití muestra la constante resonancia de ráfagas de armas automáticas, presuntamente durante el avance de las fuerzas de seguridad en la persecución de miembros de bandas armadas.\n\nLa Policía Nacional haitiana ha desplegado intervenciones terrestres y aéreas en distintas comunidades tras recientes incursiones violentas atribuidas a grupos criminales en la región.\n\n#Coordenada18Noticias #Haiti #PandillasHaiti #OperativoSeguridad #Internacionales",
+  "titulo": "<a>Intensas ráfagas de disparos</a> se escuchan en <a>Haití</a> durante un operativo contra pandillas armadas",
+  "categoria": "INTERNACIONALES",
+  "alerta": true,
+  "recorte": null,
+  "lado": "izquierda",
+  "foco": 0.5,
+  "nota": "Un video muestra presuntamente a miembros de pandillas armadas huyendo mientras las fuerzas de seguridad se acercan durante un operativo en Haití.\n\n¿Podría esto marcar un punto de inflexión en la lucha contra la violencia de las pandillas?",
+  "dur": 7.5,
+  "inicio": 0.0,
+  "largo": 7.5,
+  "tipo": "escena"
+ }
+}
