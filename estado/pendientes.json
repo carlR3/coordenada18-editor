@@ -16,5 +16,23 @@
   "inicio": 0.0,
   "largo": 7.5,
   "tipo": "escena"
+ },
+ "13": {
+  "estado": "listo",
+  "fecha": "2026-12-01T00:30:55-04:00",
+  "video": "BAACAgEAAxkDAAMNaw5NfQvX7jMtGlWngtXlCUFGqWQAArEIAAKMMnBE22PKnByMams9BA",
+  "original": "BAACAgEAAxkBAAMLaw5CgqitB1pCPxfIfZkMGuUfscgAAp8IAAKMMnBEz8Y_wJcxAgo9BA",
+  "pie": "Un ataque aéreo de Estados Unidos destruyó este martes una presunta narcolancha en aguas del mar Caribe, dejando un saldo de seis personas muertas, según informaron las autoridades.\n\nEn un video del operativo se observa el momento exacto en que la embarcación es destruida en alta mar, provocando una gran explosión de fuego y humo.\n\n#Coordenada18Noticias #EEUU #MarCaribe #Narcotrafico #Internacionales",
+  "titulo": "<a>Ataque de EE. UU.</a> deja seis muertos tras bombardear una presunta narcolancha en el Caribe",
+  "categoria": "INTERNACIONALES",
+  "alerta": true,
+  "recorte": null,
+  "lado": "izquierda",
+  "foco": 0.5,
+  "nota": "Seis muertos deja ataque de EE.UU. contra presunta narcolancha en el Caribe",
+  "dur": 14.866667,
+  "inicio": 0.0,
+  "largo": 14.9,
+  "tipo": "escena"
  }
 }
