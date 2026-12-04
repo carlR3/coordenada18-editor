@@ -34,5 +34,23 @@
   "inicio": 0.0,
   "largo": 14.9,
   "tipo": "escena"
+ },
+ "20": {
+  "estado": "listo",
+  "fecha": "2026-12-04T11:48:21-04:00",
+  "video": "BAACAgEAAxkDAAMUaxLgxJdYl7Nm1pcfxLZSpztSepoAAmUHAAKlT5lEigrwjbl_EJk9BA",
+  "original": "BAACAgEAAxkBAAMRaxLaXRA60v2UXtbdyeB08tA89pAAAl0HAAKlT5lEat1KmiwV9CY9BA",
+  "pie": "Un incendio afectó este viernes una vivienda en el ensanche Kennedy, en el Distrito Nacional. Un adulto mayor que se encontraba en el inmueble logró salir ileso durante el incidente.\n\nUnidades del Cuerpo de Bomberos acudieron al lugar para sofocar las llamas y evitar su propagación hacia propiedades vecinas en la zona. Las autoridades investigan las causas del fuego, que según reportes preliminares habría iniciado tras la chispa de un transformador.\n\n#Coordenada18Noticias #EnsancheKennedy #SantoDomingo #IncendioRD #SucesosRD",
+  "titulo": "<a>Un voraz incendio</a> afectó una vivienda este viernes en el ensanche Kennedy de Santo Domingo",
+  "categoria": "NACIONALES",
+  "alerta": true,
+  "recorte": null,
+  "lado": "izquierda",
+  "foco": 0.5,
+  "nota": "Incendio afecta vivienda en el ensanche Kennedy; adulto mayor sale ileso",
+  "dur": 18.0,
+  "inicio": 0.0,
+  "largo": 18.0,
+  "tipo": "escena"
  }
 }
