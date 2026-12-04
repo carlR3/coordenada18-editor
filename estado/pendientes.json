@@ -52,5 +52,23 @@
   "inicio": 0.0,
   "largo": 18.0,
   "tipo": "escena"
+ },
+ "25": {
+  "estado": "listo",
+  "fecha": "2026-12-04T14:43:33-04:00",
+  "video": "BAACAgEAAxkDAAMZaxMJ0249_XcoDXS1l01qsllhUtIAAoMHAAKlT5lE8T-BfauC3AU9BA",
+  "original": "BAACAgEAAxkBAAMXaxL_RXOAk26OipDQcVAdAvDgzRkAAnwHAAKlT5lE9jklXnod4L89BA",
+  "pie": "Un bombero resultó envuelto en llamas este viernes mientras combatía un fuerte incendio en un apartamento ubicado en un tercer piso en Astaná, capital de Kazajistán, según informaron medios internacionales.\n\nEn la grabación se observa el momento en que el socorrista intenta salir por una ventana rodeado por el fuego y luego desciende por una escalera telescópica. De acuerdo con los reportes de prensa, el uniformado logró salvar a unas 11 personas, entre adultos y niños, pese a que su propio equipo de protección quedó afectado por el fuego.\n\n#Coordenada18Noticias #Kazajistan #Astana #Bomberos #Incendio",
+  "titulo": "Un <a>bombero envuelto en llamas</a> rescata a varias personas durante un voraz incendio en <a>Kazajistán</a>",
+  "categoria": "INTERNACIONALES",
+  "alerta": true,
+  "recorte": null,
+  "lado": "izquierda",
+  "foco": 0.5,
+  "nota": "Video viral: incendio consume apartamento en un tercer piso en Astana, Kazajistán",
+  "dur": 13.0,
+  "inicio": 0.0,
+  "largo": 13.0,
+  "tipo": "escena"
  }
 }
