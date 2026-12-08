@@ -88,5 +88,23 @@
   "inicio": 0.0,
   "largo": 18.0,
   "tipo": "escena"
+ },
+ "33": {
+  "estado": "listo",
+  "fecha": "2026-12-08T12:04:44-04:00",
+  "video": "BAACAgEAAxkDAAMhaxgqmNWQ_VHYgQVkOfy4Xaq4q-wAAo4IAAKmMslED1PinsTP-Wc9BA",
+  "original": "BAACAgEAAxkBAAMfaxgcdN3SD2drN8PVMBdOi1oETcYAAnwIAAKmMslEfuoseDR19tk9BA",
+  "pie": "Un hombre fue arrestado por las autoridades tras ser acusado de agredir a una niña de un año de edad en un centro comercial de Brooklyn, en Estados Unidos, según informaron los reportes policiales.\n\nEn un video difundido sobre el hecho se observa al individuo sentado en una zona de descanso del establecimiento antes de ponerse de pie de manera abrupta.\n\nEl sospechoso se encuentra bajo custodia de la policía mientras se procesan los cargos en su contra por el incidente.\n\n#Coordenada18Noticias #Brooklyn #NuevaYork #EstadosUnidos #Sucesos",
+  "titulo": "<a>Arrestan a un hombre</a> acusado de golpear a una niña de un año en Brooklyn",
+  "categoria": "INTERNACIONALES",
+  "alerta": true,
+  "recorte": null,
+  "lado": "derecha",
+  "foco": 0.45,
+  "nota": "Arrestan a hombre acusado de golpear a una niña de 1 año en un centro comercial de Brooklyn",
+  "dur": 4.8,
+  "inicio": 0.0,
+  "largo": 4.8,
+  "tipo": "escena"
  }
 }
