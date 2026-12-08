@@ -70,5 +70,23 @@
   "inicio": 0.0,
   "largo": 13.0,
   "tipo": "escena"
+ },
+ "29": {
+  "estado": "listo",
+  "fecha": "2026-12-08T02:51:57-04:00",
+  "video": "BAACAgEAAxkDAAMdaxepDB8Bm34HsGPuIUxcYodlK_8AAqgIAAKmMsFEiwjlKZZPAdw9BA",
+  "original": "BAACAgEAAxkBAAMbaxehtPfBRmYhC76Fd2W82MYe3U8AAqIIAAKmMsFEUX71-Ce3XN49BA",
+  "pie": "Las fuerzas de seguridad salvadoreñas mantienen intensos operativos en Puerto Príncipe, Haití, desplegando tropas armadas y vehículos blindados para combatir a la pandilla 400 Mawozo.\n\nLas operaciones conjuntas con las autoridades locales han permitido tomar el control de puntos estratégicos, incluyendo una central eléctrica y un cuartel, mientras se mantiene la búsqueda del máximo líder del grupo criminal, quien continúa prófugo.\n\n#Coordenada18Noticias #Haiti #ElSalvador #400Mawozo #NayibBukele",
+  "titulo": "<a>Tropas salvadoreñas</a> acorralan a la pandilla <a>400 Mawozo</a> en Puerto Príncipe mientras su líder sigue prófugo",
+  "categoria": "INTERNACIONALES",
+  "alerta": true,
+  "recorte": null,
+  "lado": "izquierda",
+  "foco": 0.5,
+  "nota": "Fuerzas salvadoreñas mantienen la presión sobre 400 Mawozo; su líder sigue prófugo",
+  "dur": 18.0,
+  "inicio": 0.0,
+  "largo": 18.0,
+  "tipo": "escena"
  }
 }
