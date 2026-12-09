@@ -106,5 +106,23 @@
   "inicio": 0.0,
   "largo": 4.8,
   "tipo": "escena"
+ },
+ "37": {
+  "estado": "listo",
+  "fecha": "2026-12-09T16:58:25-04:00",
+  "video": "BAACAgEAAxkDAAMlaxnA8Fst1hoz8Ou5hDlySj-biS0AAjwMAAIuG8lE9PuOP1eR9D89BA",
+  "original": "BAACAgEAAxkBAAMjaxmzmQnBGOAw8672dT_6a-dgMMYAAhoMAAIuG8lE6ns2dq3YyF09BA",
+  "pie": "El cantante dominicano Dioli reapareció en la escena musical con su nuevo sencillo cristiano titulado “Antes de saber hablar”, según se observa en el videoclip que circula en plataformas digitales.\n\nEn el audiovisual, grabado en entornos naturales de República Dominicana, el artista interpreta la alabanza y rescata a una paloma blanca a la orilla de un río. La composición contiene letras centradas en la fe y el agradecimiento espiritual.\n\n#Coordenada18Noticias #Dioli #MusicaCristiana #AntesDeSaberHablar #MusicaDominicana",
+  "titulo": "<a>El cantante Dioli</a> reaparece con el estreno de su tema cristiano <a>'Antes de saber hablar'</a>",
+  "categoria": "NACIONALES",
+  "alerta": false,
+  "recorte": null,
+  "lado": "derecha",
+  "foco": 0.3,
+  "nota": "Dioli reaparece con \"Antes de saber hablar\", su nuevo sencillo cristiano",
+  "dur": 47.0,
+  "inicio": 0.0,
+  "largo": 47.0,
+  "tipo": "argumento"
  }
 }
