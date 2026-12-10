@@ -124,5 +124,23 @@
   "inicio": 0.0,
   "largo": 47.0,
   "tipo": "argumento"
+ },
+ "41": {
+  "estado": "listo",
+  "fecha": "2026-12-10T00:00:08-04:00",
+  "video": "BAACAgEAAxkDAAMpaxojxwPgCkLEpO6mYLeiBElh-m8AArIHAAIuG9FEONzHoPLHV509BA",
+  "original": "BAACAgEAAxkBAAMnaxoWpcUgBgjGf3L40meF34WIEmwAAqoHAAIuG9FEw5BZdgJFrGg9BA",
+  "pie": "El comunicador Ramón Tolentino afirmó que la estudiante de medicina Francheska Peralta, de 22 años y reportada como desaparecida desde hace una semana, falleció luego de que presuntamente el taxista que la transportó ofreciera detalles a las autoridades.\n\nSin embargo, la Policía Nacional desmintió este miércoles el hallazgo del cuerpo de la joven y aseguró que las unidades de investigación mantienen activa su búsqueda.\n\n#Coordenada18Noticias #FrancheskaPeralta #RamonTolentino #PoliciaNacional #SantoDomingoEste",
+  "titulo": "<a>Ramón Tolentino</a> afirma que <a>Francheska Peralta</a> falleció, pero la Policía desmiente el hallazgo",
+  "categoria": "NACIONALES",
+  "alerta": true,
+  "recorte": null,
+  "lado": "izquierda",
+  "foco": 0.5,
+  "nota": "Policía desmiente hallazgo del cuerpo de Francheska Peralta; continúa su búsqueda",
+  "dur": 31.0,
+  "inicio": 0.0,
+  "largo": 31.0,
+  "tipo": "argumento"
  }
 }
